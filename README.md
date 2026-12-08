@@ -1,15 +1,6 @@
 # hugaw
 
-A linter for the rules ESLint cannot express. Where a static rule has to decide from the
-syntax in front of it, hugaw resolves a bounded slice of real context — the component, what
-the value is used for, the bodies of the functions it calls — and sends that to a small
-calibrated model that returns typed probabilities rather than text. The decision is then made
-in ordinary code against thresholds that came from live measurement.
-
-The consumer is a coding agent: it runs the CLI, reads stdout, and applies the fix itself.
-The message is the product.
-
-*hugaw* is Cebuano for dirt.
+*hugaw* is Cebuano for dirt. It's a linter.
 
 ## What it is not
 
